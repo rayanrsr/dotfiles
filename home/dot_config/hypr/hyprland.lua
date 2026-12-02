@@ -8,6 +8,7 @@ require("appearance")
 require("workspaces")
 require("autostart")
 require("keybinds")
+require("hermes")
 require("windowrules")
 
 -- For Noctalia Color templates

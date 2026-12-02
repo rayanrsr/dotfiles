@@ -3,7 +3,7 @@
 mouse-hide-while-typing = true
 mouse-scroll-multiplier = 0.5
 macos-titlebar-style = transparent
-font-family = "JetBrainsMono NF"
+font-family = "OpenMono Nerd"
 font-size = 19
 clipboard-paste-protection = false
 mouse-hide-while-typing = true

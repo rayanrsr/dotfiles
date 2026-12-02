@@ -1,7 +1,7 @@
 local home = os.getenv("HOME")
 local mainMod = "SUPER"
 local terminal = "ghostty"
-local fileManager = "dolphin"
+local fileManager = "luciole"
 
 -- Apps
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))

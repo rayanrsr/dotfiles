@@ -1,0 +1,11 @@
+[Unit]
+Description=llama-swap (user, Hermes-selectable local model)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/llama-swap -config %h/.config/llama-swap/config.yaml -watch-config -listen 0.0.0.0:12434
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

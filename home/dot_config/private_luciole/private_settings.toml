@@ -1,0 +1,7 @@
+schema_version = 1
+
+[browser]
+background_opacity = 0.54
+color_scheme = "dark"
+list_icon_size = 64
+show_hidden = true

@@ -1,0 +1,23 @@
+healthCheckTimeout: 300
+logLevel: info
+globalTTL: 0
+unloadTimeout: 10
+
+models:
+  "deepseek-v4-pro-qwen3.5-9b-heretic":
+    name: "DeepSeek V4 Pro Qwen3.5 9B Heretic (uncensored, local)"
+    description: "Local GGUF Q8_0 on RTX 5070 Ti, thinking mode + vision, 64k ctx. Unloads after 10 min idle."
+    proxy: "http://127.0.0.1:8099"
+    cmd: |
+      /home/rayanramoul/models/deepseek-v4-pro-qwen3.5-9b-heretic/serve.sh
+    env:
+      - "PORT=8099"
+      - "HOST=127.0.0.1"
+      - "CTX=65536"
+    ttl: 600
+    unloadTimeout: 10
+    capabilities:
+      in: [text, image]
+      out: [text]
+      tools: true
+      context: 65536

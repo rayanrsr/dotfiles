@@ -43,11 +43,10 @@ packages:
       - alsa-utils # ALSA audio tools
       - archlinux-xdg-menu # XDG application menus
       - brightnessctl # Screen brightness control
-      - breeze # Qt style Dolphin uses to follow the noctalia KDE color scheme
       - faugus-launcher # Game launcher
       - cargo # Rust package manager
       - dive # Docker image layer explorer
-      - dolphin # KDE file manager
+      - luciole-git # Wayland file manager themed by noctalia
       - fd # Fast find replacement
       - github-cli # GitHub CLI
       - herdr-bin # Terminal multiplexer for coding agents
@@ -65,7 +64,6 @@ packages:
       - pipewire-alsa # ALSA support for PipeWire
       - pipewire-pulse # PulseAudio support for PipeWire
       - playerctl # Media player control CLI
-      - plasma-integration # KDE Qt platform theme so Dolphin reads kdeglobals colors/icons
       - presenterm # Terminal slide presenter
       - python-pip # Python package installer
       - python-prompt_toolkit # Python prompt library
@@ -122,7 +120,6 @@ packages:
       - overskride # Bluetooth manager
       - protonplus # Proton tool manager
       - vicinae-bin # Desktop launcher
-      - sddm-theme-sugar-candy # SDDM login theme
       - signal-desktop # Secure messaging app
       - slurp # Wayland region selector
       - steam # Game platform
@@ -151,6 +148,7 @@ packages:
       - localsend # LAN file sharing
       - mangohud # In-game performance overlay
       - miniflux-bin # RSS reader server
+      - nuvio-desktop # Media streaming app
       - path-of-building-community-git # Path of Exile build planner
       - prismlauncher # Minecraft launcher
       - proton-mail-bin # Proton Mail desktop
@@ -162,6 +160,7 @@ packages:
       - vkbasalt # Vulkan post-processing
 
       - ttf-material-symbols-variable-git # Material Symbols font
+      - ttf-openmono-nerd # OpenMono Nerd Font, default UI and terminal font
       - ttf-meslo-nerd # Meslo Nerd Font
       - xdg-desktop-portal-hyprland # Hyprland desktop portal
       - xsensors # Hardware sensor monitor

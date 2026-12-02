@@ -87,7 +87,7 @@ enabled = ["noctalia/wallhaven"]
 [shell]
 avatar_path = "~/.local/share/chezmoi/assets/avatar.png"
 corner_radius_scale = 1.0500000156462193
-font_family = "JetBrainsMono NF"
+font_family = "OpenMono Nerd"
 
 [shell.greeter_sync]
 auto_sync = true
@@ -124,13 +124,8 @@ builtin = "Rosé Pine"
 pure_black_dark = true
 
 [theme.templates]
-builtin_ids = ["alacritty", "btop", "foot", "gtk3", "gtk4", "ghostty", "hyprland", "mango", "qt"]
+builtin_ids = ["alacritty", "btop", "foot", "gtk3", "gtk4", "ghostty", "hyprland", "luciole", "mango", "qt"]
 community_ids = ["zen-browser", "neovim", "obsidian", "zed", "discord", "heroiclauncher", "lazygit", "steam", "telegram", "yazi", "hyprtoolkit"]
-
-[theme.templates.user.kde]
-input_path = "/usr/share/noctalia/assets/templates/kde/kcolorscheme.colors"
-output_path = "~/.local/share/color-schemes/noctalia.colors"
-post_hook = "bash ~/.config/noctalia/templates/kde-apply.sh ~/.local/share/color-schemes/noctalia.colors"
 
 [wallpaper]
 directory = "~/.local/share/chezmoi/wallpapers"
